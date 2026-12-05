@@ -1,4 +1,5 @@
 # Employee Management App
+[CI/CD](https://github.com/Jamesvean/employee-management-app/actions/workflows/deploy.yml/badge.svg)
 
 A lightweight Flask application that serves sample employee records as JSON. The project demonstrates how to build a Docker image, verify it with an HTTP health check, publish it to Docker Hub, and deploy it through GitHub Actions.
 
